@@ -1,0 +1,5 @@
+VALIDAÇÃO FINAL
+Modo: full
+Status: OK
+- Imports verificados em 16 arquivos Python.
+- Check de execução quick: recomenda-se manter o log da execução quick anterior; a validação full verifica os artefatos atuais.

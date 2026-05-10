@@ -1,0 +1,232 @@
+[
+  {
+    "path": "outputs/figures/stage1_under_over_confusion_mlp_underfit.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_under_over_confusion_mlp_good.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_under_over_confusion_mlp_overfit.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_under_over_confusion_rbf_underfit.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_under_over_confusion_rbf_good.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_under_over_confusion_rbf_overfit.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_perceptron_accuracy_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_perceptron_accuracy_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_perceptron_sensitivity_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_perceptron_sensitivity_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_perceptron_specificity_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_perceptron_specificity_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_perceptron_precision_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_perceptron_precision_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_perceptron_f1_score_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_perceptron_f1_score_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_adaline_accuracy_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_adaline_accuracy_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_adaline_sensitivity_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_adaline_sensitivity_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_adaline_specificity_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_adaline_specificity_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_adaline_precision_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_adaline_precision_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_adaline_f1_score_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_adaline_f1_score_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_mlp_accuracy_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_mlp_accuracy_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_mlp_sensitivity_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_mlp_sensitivity_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_mlp_specificity_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_mlp_specificity_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_mlp_precision_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_mlp_precision_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_mlp_f1_score_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_mlp_f1_score_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_rbf_accuracy_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_rbf_accuracy_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_rbf_sensitivity_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_rbf_sensitivity_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_rbf_specificity_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_rbf_specificity_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_rbf_precision_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_rbf_precision_worst.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_rbf_f1_score_best.png",
+    "expected": 280,
+    "total": 280
+  },
+  {
+    "path": "outputs/figures/stage1_confusion_rbf_f1_score_worst.png",
+    "expected": 280,
+    "total": 280
+  }
+]

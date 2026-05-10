@@ -1,0 +1,42 @@
+[
+  {
+    "path": "outputs/figures/stage2_confusion_perceptron_best.png",
+    "expected": 128,
+    "total": 128
+  },
+  {
+    "path": "outputs/figures/stage2_confusion_perceptron_worst.png",
+    "expected": 128,
+    "total": 128
+  },
+  {
+    "path": "outputs/figures/stage2_confusion_adaline_best.png",
+    "expected": 128,
+    "total": 128
+  },
+  {
+    "path": "outputs/figures/stage2_confusion_adaline_worst.png",
+    "expected": 128,
+    "total": 128
+  },
+  {
+    "path": "outputs/figures/stage2_confusion_mlp_best.png",
+    "expected": 128,
+    "total": 128
+  },
+  {
+    "path": "outputs/figures/stage2_confusion_mlp_worst.png",
+    "expected": 128,
+    "total": 128
+  },
+  {
+    "path": "outputs/figures/stage2_confusion_rbf_best.png",
+    "expected": 128,
+    "total": 128
+  },
+  {
+    "path": "outputs/figures/stage2_confusion_rbf_worst.png",
+    "expected": 128,
+    "total": 128
+  }
+]
